@@ -1,0 +1,58 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+.nuget/
+
+# Rider/IDE
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Database
+*.mdf
+*.ldf
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Local secrets
+appsettings.*.json
+*.local
+
+# Test results
+TestResults/
+
+# Visual Studio Code workspace
+*.code-workspace
+
+# Ignore publish output
+publish/
+
+# Ignore package directories
+**/packages/
+
+# Ignore user-specific files
+*.dbmdl
+*.bak
+
+# Ignore NuGet global packages folder (optional)
+# %userprofile%\.nuget\packages\
